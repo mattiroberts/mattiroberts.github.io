@@ -78,6 +78,6 @@ void draw()
     line(50+xscaler*(counter-1), height-50-yscaler*oldypos / (float)(counter-1), 50+xscaler*counter, height-50-yscaler*ypos / (float)counter);
   }
   
-  if( counter < 10 ) { cycler = 0; noLoop(); }
+  // if( counter < 10 ) { cycler = 0; noLoop(); }
   
 }
